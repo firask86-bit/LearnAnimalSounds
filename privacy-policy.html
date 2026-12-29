@@ -1,23 +1,4 @@
 <!DOCTYPE html>
-<!--
-  DRAFT — read it before you publish it.
-
-  Two things must be corrected first, both marked REPLACE below:
-    • the contact email address
-    • the effective date
-
-  And one thing must be kept true: this page states that the app collects no
-  personal data and that voice audio never leaves the device. That is accurate
-  for the current build (src/ads/ads.ts requests non-personalised ads only and
-  never reads the IDFA; SpeechBridge.swift forces on-device recognition). If
-  anyone later adds analytics, a crash reporter, personalised ads, or any
-  server call, this page becomes false and has to be updated in the same
-  release. A privacy policy that has drifted from the code is worse than none.
-
-  This is a plain, self-contained HTML file. Host it anywhere that gives a
-  stable public URL — GitHub Pages, a static host, your own site — and put that
-  URL into App Store Connect under App Privacy → Privacy Policy URL.
--->
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
@@ -72,7 +53,7 @@
   <!-- ───────────────────────────── العربية ───────────────────────────── -->
   <section>
     <h1>سياسة الخصوصية</h1>
-    <p class="date">تطبيق «تعلم أصوات الحيوانات» — آخر تحديث: <!-- REPLACE -->[التاريخ]</p>
+    <p class="date">تطبيق «تعلم أصوات الحيوانات» — آخر تحديث: 29 كانون الأول 2026</p>
 
     <p class="lead">
       هذا التطبيق موجّه للأطفال. لا نجمع أي معلومات شخصية عن طفلك، ولا نطلب
@@ -90,7 +71,7 @@
     <ul>
       <li>الملصقات التي جمعها طفلك وعدد الجولات التي أنهاها</li>
       <li>لغة التطبيق المختارة</li>
-      <li>إعدادات الأهل (الأصوات، الموسيقى، الجواب بالصوت)</li>
+      <li>إعدادات الأهل (الأصوات، الجواب بالصوت)</li>
       <li>ما إذا كانت الإعلانات قد أُزيلت بالشراء</li>
     </ul>
     <p>حذف التطبيق يمحو هذه البيانات كلها.</p>
@@ -103,7 +84,8 @@
     </p>
     <ul>
       <li>لا يُرسل الصوت إلى خوادمنا ولا إلى أي طرف ثالث.</li>
-      <li>لا يُحفظ الصوت في أي ملف، ولا يبقى بعد انتهاء المحاولة.</li>
+      <li>في لعبة الأسماء لا يُحفظ الصوت في أي ملف، ولا يبقى بعد انتهاء المحاولة.</li>
+      <li>في «قلّد الصوت» يُحفظ آخر تسجيل فقط في ملف مؤقّت على الجهاز ليسمعه الطفل، ويحلّ كل تسجيل جديد محلّ سابقه، ولا يُرسل إلى أي مكان.</li>
       <li>
         إذا كان الجهاز لا يدعم التعرّف على الكلام محلياً، يخفي التطبيق هذه
         الميزة تماماً بدلاً من إرسال الصوت إلى الإنترنت.
@@ -123,19 +105,18 @@
       <li>إعلانات <strong>غير مخصّصة</strong> فقط — لا تتبّع لسلوك المستخدم ولا استهداف.</li>
       <li>وسم كل طلب إعلان بأنه <em>موجّه للأطفال</em> وبأن المستخدم <em>دون سن الموافقة</em>.</li>
       <li>محتوى مناسب لجميع الأعمار فقط (تصنيف G).</li>
-      <li>لا نقرأ معرّف الإعلانات (IDFA)، ولذلك لا يعرض التطبيق طلب إذن التتبّع.</li>
-      <li>لا تظهر الإعلانات أثناء اللعب إطلاقاً.</li>
+      <li>لا نقرأ معرّف الإعلانات على آيفون ولا على أندرويد، ولذلك لا يعرض التطبيق طلب إذن التتبّع.</li>
+      <li>لا تظهر الإعلانات أثناء الألعاب. يظهر شريط إعلاني في الشاشة الرئيسية وشاشة بطاقات الحيوانات، وإعلان كامل أحياناً بعد انتهاء الجولات.</li>
     </ul>
     <p>
-      تعمل Google كمزوّد للإعلانات وقد تعالج بيانات تقنية محدودة لعرض الإعلان
-      ومنع الاحتيال. راجع
+      تعمل Google كمزوّد للإعلانات وقد تعالج بيانات تقنية لعرض الإعلان وقياسه ومنع الاحتيال: عنوان IP (وقد يُستدل منه على موقع تقريبي)، والتفاعل مع التطبيق والإعلان، وبيانات الأعطال والأداء، ومعرّفاً تقنياً للتطبيق على الجهاز ليس معرّف الإعلانات. تُنقل هذه البيانات مشفّرة. راجع
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>.
       يمكن إزالة الإعلانات نهائياً بعملية شراء واحدة داخل التطبيق.
     </p>
 
     <h2>المشتريات</h2>
     <p>
-      عملية الشراء تتم عبر App Store وتديرها Apple بالكامل. لا نرى ولا نستلم
+      عملية الشراء تتم عبر App Store أو Google Play، وتديرها Apple أو Google بالكامل. لا نرى ولا نستلم
       أي معلومات دفع.
     </p>
 
@@ -159,13 +140,13 @@
     </p>
 
     <h2>للتواصل</h2>
-    <p>لأي سؤال عن الخصوصية: <a href="mailto:REPLACE@example.com"><!-- REPLACE -->REPLACE@example.com</a></p>
+    <p>لأي سؤال عن الخصوصية: <a href="mailto:firask86@gmail.com">firask86@gmail.com</a></p>
   </section>
 
   <!-- ───────────────────────────── English ───────────────────────────── -->
   <section class="en" lang="en" dir="ltr">
     <h1>Privacy Policy</h1>
-    <p class="date">Learn Animal Sounds — last updated: <!-- REPLACE -->[date]</p>
+    <p class="date">Learn Animal Sounds — last updated: 29 December 2026</p>
 
     <p class="lead">
       This app is made for children. We collect no personal information about
@@ -184,7 +165,7 @@
     <ul>
       <li>The stickers your child has collected and how many rounds they finished</li>
       <li>The chosen app language</li>
-      <li>Parent settings (sounds, music, voice answering)</li>
+      <li>Parent settings (sounds, voice answering)</li>
       <li>Whether ads have been removed by purchase</li>
     </ul>
     <p>Deleting the app erases all of it.</p>
@@ -198,7 +179,8 @@
     </p>
     <ul>
       <li>The audio is not sent to our servers or to any third party.</li>
-      <li>It is never written to a file and does not outlive the attempt.</li>
+      <li>In the name game it is never written to a file and does not outlive the attempt.</li>
+      <li>In "Copy the sound" only the latest recording is kept, in a temporary file on the device so the child can hear it. Each new recording replaces the last, and it is never sent anywhere.</li>
       <li>
         If a device cannot recognise speech on-device, the app hides the feature
         entirely rather than sending audio over the internet.
@@ -220,19 +202,18 @@
       <li><strong>Non-personalised</strong> ads only — no behavioural tracking or targeting.</li>
       <li>Every request tagged as <em>child-directed</em> and <em>under the age of consent</em>.</li>
       <li>General-audience content only (G rating).</li>
-      <li>We never read the advertising identifier (IDFA), so the app shows no tracking prompt.</li>
-      <li>Ads never appear during play.</li>
+      <li>We never read the advertising identifier on iPhone or Android, so the app shows no tracking prompt.</li>
+      <li>Ads never appear during the games. A banner is shown on the home screen and the animal cards screen, and a full-screen ad sometimes appears after rounds are finished.</li>
     </ul>
     <p>
-      Google acts as the ad provider and may process limited technical data to
-      serve ads and prevent fraud. See
+      Google acts as the ad provider and may process technical data to serve and measure ads and prevent fraud: the IP address (which can suggest an approximate location), interactions with the app and the ad, crash and performance data, and a technical identifier for the app on the device that is not the advertising ID. This data is encrypted in transit. See
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's privacy policy</a>.
       Ads can be removed permanently with a single in-app purchase.
     </p>
 
     <h2>Purchases</h2>
     <p>
-      Purchases go through the App Store and are handled entirely by Apple. We
+      Purchases go through the App Store or Google Play and are handled entirely by Apple or Google. We
       never see or receive any payment information.
     </p>
 
@@ -257,7 +238,7 @@
     </p>
 
     <h2>Contact</h2>
-    <p>Any privacy question: <a href="mailto:REPLACE@example.com"><!-- REPLACE -->REPLACE@example.com</a></p>
+    <p>Any privacy question: <a href="mailto:firask86@gmail.com">firask86@gmail.com</a></p>
   </section>
 
   <footer>© 2026 Firas Kamal</footer>
